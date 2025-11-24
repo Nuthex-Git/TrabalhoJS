@@ -30,6 +30,7 @@ $("#alterarClass").click(function (){
 
      $("#teste3").removeClass("alert-success").addClass("alert-primary");
      $("#alternarClass").removeClass("btn-success").addClass("btn-primary");
+     
 });
 
 $("#alternar1").click(function () {
@@ -58,10 +59,10 @@ $("#alternar2").click(function () {
 
 $("#alternar3").click(function () {
     $("#link").attr({
-        "href": "https:vestibulinho.etec.sp.gov.br",
-        "title": "Vestibulinho"
+        "href": "https://portal.unifesp.br",
+        "title": "Unifesp"
     });
-    $("#link").text("Vestibulinho");
+    $("#link").text("Unifesp");
     $("#alternar3").hide();
     $("#alternar2").hide();
     $("#alternar1").hide();
@@ -70,10 +71,10 @@ $("#alternar3").click(function () {
 
 $("#alternar4").click(function () {
     $("#link").attr({
-        "href": "https://teams.live.com/free",
-        "title": "Teams"
+        "href": "https://cursos.ceunsp.edu.br",
+        "title": "CEUNSP"
     });
-    $("#link").text("Teams");
+    $("#link").text("CEUNSP");
     $("#alternar4").hide();
     $("#alternar3").hide();
     $("#alternar2").hide();
